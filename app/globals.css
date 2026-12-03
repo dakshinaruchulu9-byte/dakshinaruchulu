@@ -6,6 +6,12 @@
   --foreground-rgb: 48, 34, 31;
   --background-start-rgb: 255, 248, 236;
   --background-end-rgb: 255, 252, 247;
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-cormorant: 'Cormorant Garamond', Garamond, serif;
+  --font-poppins: 'Poppins', system-ui, sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-telugu-sans: 'Noto Sans Telugu', sans-serif;
+  --font-telugu-serif: 'Noto Serif Telugu', serif;
 }
 
 html {
